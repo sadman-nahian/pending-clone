@@ -1,0 +1,39 @@
+.custom-container {
+  width: 100%;
+}
+
+.custom-container .rmdp-input {
+  width: 100%;
+}
+
+.rmdp-input {
+  padding: 1.2rem 0.5rem !important;
+  border: solid #d1d5dc 1px !important;
+  border-radius: 8px !important;
+}
+
+.rmdp-input:focus {
+  box-shadow: 0 0 0px 2px #193cb8 !important;
+}
+
+.rmdp-wrapper {
+  border: solid #d1d5dc 3px;
+  padding: 0.5rem;
+}
+
+/* .rmdp-panel-body {
+  width: 150px;
+}
+
+.rmdp-panel.right {
+  width: 150px;
+}
+
+.rmdp-panel.body li {
+  padding: 0.1rem;
+} */
+
+.rmdp-top-class {
+  gap: 0.5rem;
+  justify-content: space-evenly;
+}
